@@ -1,0 +1,35 @@
+body{
+    background-color: aquamarine;
+    display:flexbox;
+    padding-left: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+#nome_completo{
+background-color: aqua;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+border: 10px 50px;
+
+};
+
+#nome_completo .h1{
+font-family: 'Courier New', Courier, monospace;
+display: flex;
+padding-left: 10px;
+padding-top: 10px;
+}
+#email{
+  background-color: aqua;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  border: 10px 50px;
+  padding-left: 20px
+  
+};
+
+#senha {
+background-color: aqua;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+border: 40px 100px;
+padding-left: 40x;
+};
